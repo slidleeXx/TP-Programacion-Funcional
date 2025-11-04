@@ -10,16 +10,6 @@ Requisitos previos
 Java JDK 8 o superior (se recomienda JDK 17 o más).
 Un entorno de desarrollo (IntelliJ IDEA, VS Code, Eclipse, etc.) o terminal con javac y java.
 
-Estructura de proyecto:
-src/
-├── entidades/
-│   ├── Alumno.java
-│   ├── Empleado.java
-│   ├── Libro.java
-|   ├── Persona.java
-│   └── Producto.java
-└── Main.java
-
 Pasos para ejecutar
 - Importar proyecto
 - Compilar Clases
